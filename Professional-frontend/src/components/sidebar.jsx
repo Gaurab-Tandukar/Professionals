@@ -1,7 +1,7 @@
 import Profile from './profile';
 
-export function Sidebar(user) {
+export function Sidebar() {
     return (
-        <Profile user={user} />
+        <Profile />
     );
 }

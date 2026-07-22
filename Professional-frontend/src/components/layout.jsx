@@ -1,7 +1,7 @@
 import { Sidebar } from "./sidebar";
 
-export default function Layout({ user }) {
+export default function Layout() {
   return (
-    <Sidebar user={user} />
+    <Sidebar />
   );
 }
