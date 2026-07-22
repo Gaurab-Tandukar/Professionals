@@ -1,17 +1,16 @@
-// import React from 'react'
-import Cart from './Cart'
+// import { useState } from 'react';
+import Layout from './components/layout.jsx';
+import Home from './pages/home/component/index.jsx';
 
 function App() {
-
-  const cartItems = [
-    { id: 1, name: 'Item 1', price: '$10' },
-    { id: 2, name: 'Item 2', price: '$20' },
-    { id: 3, name: 'Item 3', price: '$30' },
-  ];
+  // const [user, setUser] = useState("Gaurab");
+  const user = "Gaurab";
 
   return (
-    <Cart cartItems={cartItems} clientName="Gaurab" />
+    <Layout user = {user}>
+      <Home />
+    </Layout>
   );
 }
 
-export default App
+export default App;
