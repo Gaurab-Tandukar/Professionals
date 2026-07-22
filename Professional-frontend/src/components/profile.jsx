@@ -1,8 +1,8 @@
-import { UseContext } from 'react';
+import { useContext } from 'react';
 import { UserContext } from '../App';
 
 export function Profile() {
-    const {user} = UseContext(UserContext);
+    const {user} = useContext(UserContext);
 
     return (
         <div>

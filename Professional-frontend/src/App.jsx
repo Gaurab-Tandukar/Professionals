@@ -1,8 +1,8 @@
 import { createContext, useState } from 'react';
-import Layout from './components/Layout';   // Removed .jsx extension
+import {Layout} from './components/layout';   // Removed .jsx extension
 import Home from './pages/home/component';
 
-const UserContext = createContext();
+export const UserContext = createContext();
 
 function App() {
   const [user, setUser] = useState("Gaurab");   // Better to keep it as state
